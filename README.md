@@ -11,19 +11,6 @@ It demonstrates how to deploy a simple static HTML file to a public S3 website e
 ---
 
 
-
-\## 🚀 Live Demo
-
-
-
-🖥️ \[Visit the site](http://mystaticwebsite-gjc-2025.s3-website.us-east-2.amazonaws.com/)
-
-
-
----
-
-
-
 \## 🧱 Tech Stack
 
 
